@@ -49,15 +49,4 @@ jobs:
           git add -A
           git commit -m "Bi-weekly publish: $DRAFT_NAME [$TODAY_ISO]"
           git push
-
-  bml-social-post:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      - name: Post to Buffer
-        env:
-          ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_KEY }}
-          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
-          PROFILE_ID: "6a0fabbd090476fb99479059"
-        run: python3 bml_autopost.py
+ 
