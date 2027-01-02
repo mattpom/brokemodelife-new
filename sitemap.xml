@@ -131,6 +131,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://brokemodelife.com/family.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://brokemodelife.com/ai-for-people-over-50.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
